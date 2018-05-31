@@ -37,7 +37,9 @@ If the upload was successful, the board is now prepared as an Access Point.
 
 ## Step 4: Connect the NodeMcu Access Point
 
-On your Android Device, open: Settings > WLAN, you will find an access point with a name like ESP_XXXX, connect to it.  By default the network is open, and the IP Address is `192.168.4.1`.
+On your Android Device, open: Settings > WLAN, you will find an Access Point with a name like ESP_XXXX, connect it.
+
+By default the network is open, and the IP Address is `192.168.4.1`.
 
 
 ## Step 5: Update your Android Application
