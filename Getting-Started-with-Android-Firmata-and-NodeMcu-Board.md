@@ -31,7 +31,7 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
   > crw-rw-rw-  1 root  wheel   38,  11  5 31 23:51 /dev/cu.SLAB_USBtoUART
   ````
 
-  If it still NOT working, change another cable may help... :sweat_smile:
+  If it still not working, change another cable may help... :sweat_smile:
 
 
 > See <https://github.com/nodemcu/nodemcu-devkit/wiki/Getting-Started-on-OSX> for more information.
