@@ -1,4 +1,4 @@
-# Setup Arduino IDE
+## Step 1: Setup Arduino IDE
 
 Starting with 1.6.4, Arduino IDE allows installation of third-party platform packages using Boards Manager.
 
@@ -10,8 +10,42 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
 - Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
 
-> See <https://github.com/esp8266/Arduino/> for more information.
+
+> See <https://github.com/esp8266/Arduino> for more information.
 
 
-# Setup NodeMcu
+## Step 2: Install Usb Driver (for Mac OSX users)
 
+Download and install the [SiLabs serial driver for the chip](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx).
+
+
+> See <https://github.com/nodemcu/nodemcu-devkit/wiki/Getting-Started-on-OSX> for more information.
+
+
+## Step 3: Setup NodeMcu
+
+- Open the Arduino IDE, select: File > Examples > Firmata > StandardFirmataWiFi
+
+- Open Tools > Board, select: NodeMCU 1.0 (ESP-12E Module)
+
+- Open Tools > Port, select the corresponding port
+
+- Hold the flash button on the NodeMCU board and Click the "Upload" button.
+
+If the upload was successful, the board is now prepared as an Access Point.
+
+
+## Step 4: Connect the NodeMcu Access Point
+
+On your Android Device, open: Settings > WLAN, you will find an access point with a name like ESP_XXXX, connect to it.  By default the network is open, and the IP Address is `192.168.4.1`.
+
+
+## Step 5: Update your Android Application
+
+Now you can change the Transport URI to `tcp://192.168.4.1`.
+
+````
+connectBoard("tcp://192.168.4.1".toTransport(), {
+    ...
+})
+````
