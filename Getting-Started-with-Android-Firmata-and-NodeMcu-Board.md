@@ -26,6 +26,8 @@ Download and install the [SiLabs serial driver for the chip](https://www.silabs.
 
 - Open the Arduino IDE, select: File > Examples > Firmata > StandardFirmataWiFi
 
+  ![](images/StandardFirmataWiFi.jpg)
+
 - Open Tools > Board, select: NodeMCU 1.0 (ESP-12E Module)
 
 - Open Tools > Port, select the corresponding port
