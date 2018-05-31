@@ -86,11 +86,11 @@ By default the network is open, and the IP Address is `192.168.4.1`.
 
 ## Step 5: Update your Android Application
 
-Now you can change the Transport URI to `tcp://<nodemcu_ip_address>:3030`.
+Now you can change the Transport URI to `tcp://<nodemcu_ip_address>:3030` in your Android Program.
 
 ````kotlin
 /**
- * If you are using the NodeMcu as an Access Point, the URI should be:
+ * For example, if you are using the NodeMcu as an Access Point, then the URI should be:
  *
  *   "tcp://192.168.4.1:3030"
  */
