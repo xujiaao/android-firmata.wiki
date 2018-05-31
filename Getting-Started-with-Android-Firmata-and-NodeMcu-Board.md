@@ -68,7 +68,7 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
 - Open Tools, select corresponding Board and Port
 
-  ![](images/NodeMcu-Tools.png)
+  ![](images/NodeMcu-Tools.jpg)
 
 - Hold the Flash Button on the NodeMCU board and Click the "Upload" button.
 
@@ -79,7 +79,7 @@ If the upload was successful, the board is now prepared.
 
 On your Android Device, open: Settings > WLAN, you will find an Access Point with a name like ESP_XXXX, connect it.
 
-![](images/NodeMcu-AP.png)
+![](images/NodeMcu-AP.jpg)
 
 By default the network is open, and the IP Address is `192.168.4.1`.
 
