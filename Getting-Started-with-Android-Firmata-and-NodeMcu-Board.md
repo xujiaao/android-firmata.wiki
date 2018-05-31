@@ -8,7 +8,11 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
 - Enter `http://arduino.esp8266.com/stable/package_esp8266com_index.json` into Additional Board Manager URLs field. You can add multiple URLs, separating them with commas.
 
+  ![](images/NodeMcu-Preferences.png)
+
 - Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
+
+  ![](images/NodeMcu-BoardManager.png)
 
 
 > See <https://github.com/esp8266/Arduino> for more information.
