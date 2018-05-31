@@ -43,27 +43,57 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
   ![](images/StandardFirmataWiFi.jpg)
 
+- Modify these lines in file "wifiConfig.h":
+
+  ````cpp
+  // STEP 3 [REQUIRED for all boards and shields]
+  // replace this with your wireless network SSID
+  char ssid[] = "your_network_name";
+  ...
+
+  // STEP 4 [OPTIONAL for all boards and shields]
+  // If you want to use a static IP (v4) address, uncomment the line below. You can also change the IP.
+  // If the first line is commented out, the WiFi shield will attempt to get an IP from the DHCP server.
+  // If you are using a static IP with the ESP8266 then you must also uncomment the SUBNET and GATEWAY.
+  #define STATIC_IP_ADDRESS  192,168,1,113
+  #define SUBNET_MASK        255,255,255,0 // REQUIRED for ESP8266_WIFI, optional for others
+  #define GATEWAY_IP_ADDRESS 192,168,1,1   // REQUIRED for ESP8266_WIFI, optional for others
+  ...
+
+  // STEP 6 [REQUIRED for all boards and shields]
+  ...
+  char wpa_passphrase[] = "your_wpa_passphrase";
+  ...
+  ````
+
 - Open Tools, select corresponding Board and Port
 
   ![](images/NodeMcu-Tools.png)
 
-- Hold the flash button on the NodeMCU board and Click the "Upload" button.
+- Hold the Flash Button on the NodeMCU board and Click the "Upload" button.
 
-If the upload was successful, the board is now prepared as an Access Point.
+If the upload was successful, the board is now prepared.
 
 
-## Step 4: Connect the NodeMcu Access Point
+## Step 4: Connect the NodeMcu Access Point (Optional)
 
 On your Android Device, open: Settings > WLAN, you will find an Access Point with a name like ESP_XXXX, connect it.
+
+![](images/NodeMcu-AP.png)
 
 By default the network is open, and the IP Address is `192.168.4.1`.
 
 
 ## Step 5: Update your Android Application
 
-Now you can change the Transport URI to `tcp://192.168.4.1`.
+Now you can change the Transport URI to `tcp://<nodemcu_ip_address>:3030`.
 
-````
+````kotlin
+/**
+ * If you are using the NodeMcu as an Access Point, the URI should be:
+ *
+ *   "tcp://192.168.4.1:3030"
+ */
 connectBoard("tcp://192.168.4.1".toTransport(), {
     ...
 })
