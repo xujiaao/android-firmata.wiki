@@ -70,9 +70,7 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
   ![](images/NodeMcu-Tools.jpg)
 
-- Hold the Flash Button on the NodeMCU board and Click the "Upload" button.
-
-If the upload was successful, the board is now prepared.
+- Hold the **Flash Button** on the NodeMCU board and Click the "Upload" button.
 
 
 ## Step 4: Connect the NodeMcu Access Point (Optional)
@@ -90,7 +88,7 @@ Now you can change the Transport URI to `tcp://<nodemcu_ip_address>:3030` in you
 
 ````kotlin
 /**
- * For example, if you are using the NodeMcu as an Access Point, then the URI should be:
+ * If you are using the NodeMcu as an Access Point, then the URI should be:
  *
  *   "tcp://192.168.4.1:3030"
  */
