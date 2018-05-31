@@ -22,6 +22,17 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
 Download and install the [SiLabs serial driver for the chip](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx).
 
+Plug in your NodeMcu board via USB, and make sure the serial port is available:
+
+````bash
+# Make sure the '/dev/cu.SLAB_USBtoUART' exists
+$ ls -lah /dev/cu*
+> ...
+> crw-rw-rw-  1 root  wheel   38,  11  5 31 23:51 /dev/cu.SLAB_USBtoUART
+````
+
+If it dose NOT work, change another cable may help... :sweat_smile:
+
 
 > See <https://github.com/nodemcu/nodemcu-devkit/wiki/Getting-Started-on-OSX> for more information.
 
