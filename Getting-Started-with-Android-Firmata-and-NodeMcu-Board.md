@@ -43,9 +43,9 @@ Starting with 1.6.4, Arduino IDE allows installation of third-party platform pac
 
   ![](images/StandardFirmataWiFi.jpg)
 
-- Open Tools > Board, select: NodeMCU 1.0 (ESP-12E Module)
+- Open Tools, select corresponding Board and Port
 
-- Open Tools > Port, select the corresponding port
+  ![](images/NodeMcu-Tools.png)
 
 - Hold the flash button on the NodeMCU board and Click the "Upload" button.
 
