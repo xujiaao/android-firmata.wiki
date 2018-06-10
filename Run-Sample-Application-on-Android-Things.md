@@ -1,6 +1,6 @@
-n. [Download](https://www.vysor.io) and Install Vysor on your Computer
+#. [Download](https://www.vysor.io) and Install Vysor on your Computer
 
-m. Power up the Android Things and Connect it:
+#. Power up the Android Things and Connect it:
 
     ````bash
     $ adb connect Android.local
